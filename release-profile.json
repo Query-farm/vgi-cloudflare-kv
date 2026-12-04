@@ -1,8 +1,7 @@
 {
   "service": "kv",
-  "candidate_repository": "Query-farm/vgi-cloudflare-kv",
+  "repository": "Query-farm/vgi-cloudflare-kv",
   "bin": "vgi-cloudflare-kv-worker",
   "entry": "src/entries/kv.ts",
-  "version": "0.1.0",
-  "published": false
+  "version": "0.1.0"
 }
